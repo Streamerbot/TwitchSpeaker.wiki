@@ -1,4 +1,4 @@
-**How to setup Google**
+# How to setup Google
 
 Goto Google Cloud Services, you can setup a free account and get a trial which lasts for 12 months if I remember correctly.  There are also limits.
 
