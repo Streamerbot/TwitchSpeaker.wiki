@@ -1,4 +1,4 @@
-**How to setup Amazon**
+# How to setup Amazon
 
 First you will need an Amazon AWS account, you can also setup a free trial.  I believe this also lasts for 12 months.  Once you have the account setup follow the steps below.
 
