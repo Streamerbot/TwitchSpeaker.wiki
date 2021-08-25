@@ -1,3 +1,12 @@
+## Version 0.0.44 - 2021/08/24
+```diff
++ Enable and fix Twitch Host event
++ Misc fixes/tweaks
+```
+
+# Past Versions
+Will re-organize these in a descending order
+
 ## Version 0.0.4 - 07/06/2020
 ```diff
 + Fix not being able to connect after disconnect
