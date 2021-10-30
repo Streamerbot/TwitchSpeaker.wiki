@@ -1,10 +1,44 @@
+## Version 0.0.46 - 2021/08/24
+```diff
++ Add Acapella TTS Service
++ Add CereCloud Voice TTS Service
++ Fix speaking permission for subscribers
++ Load channel rewards when connecting to Twitch
++ Fix speaking of first emote (was saying the last)
++ Fix removal of emotes
++ Add support for SevenTV emotes
++ Fix BTTV emotes not being ignored if configured to
++ Fix removal of cheermotes
++ Fix minimum cheer amount not being used
++ Harden Twitch token validation
++ Add new command (!tts permissions) to enable/disable specific permissions
++ Update TTS service libraries (AWS, Google, Azure, Watson)
++ Improve shutdown time
++ Add option to be able to silence !tts command output
++ Update VIP/Mods when connecting to Twitch
++ Update cheermotes to be case insensitive (cheer5, Cheer5 would both be caught now)
++ Update networking code to support running on Linux
++ Misc fixes/tweaks
+```
+
+# Past Versions
+
+## Version 0.0.45 - 2021/08/24
+```diff
++ Some fixes/changes
++ Fix the Twitch host event, there were a few issues causing crashes
++ Add %input% variable to Channel Reward messages
++ Fix voice fall back selection, was not working correctly
++ Misc fixes/improvements
+```
+
 ## Version 0.0.44 - 2021/08/24
 ```diff
 + Enable and fix Twitch Host event
 + Misc fixes/tweaks
 ```
 
-# Past Versions
+# Older Versions
 Will re-organize these in a descending order
 
 ## Version 0.0.4 - 07/06/2020
