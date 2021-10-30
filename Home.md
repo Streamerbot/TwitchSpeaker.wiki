@@ -2,7 +2,7 @@
 
 A standalone Windows application that you can use to give your viewers a voice from 4 different cloud services (Google Cloud, Amazon AWS Polly, Microsoft Azure Cognitive Services, IBM Watson, CereCloud Voice, Acapela Cloud) as well as Windows SAPI5 support.
 
-Be sure to check out the [Change Llog](Change-Log) to see what's new and changed!
+Be sure to check out the [Change Log](Change-Log) to see what's new and changed!
 
 ## Information
 
