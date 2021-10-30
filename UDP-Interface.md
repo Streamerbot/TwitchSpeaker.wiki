@@ -2,7 +2,7 @@
 Port: `6669`
 
 Payload Data (currently available):
-```
+```json
 { "command": "pause" }
 { "command": "resume" }
 { "command": "clear" }
@@ -17,4 +17,14 @@ Payload Data (currently available):
 { "command": "reg", "mode": "del", "user": "%user%", "id": "%userId%" }
 { "command": "profile", "profile": "none" }
 { "command": "profile", "profile": "<profile name>" 
+```
+
+You can also send text to be spoken
+```json
+{
+  "command": "speak",
+  "id": "<id>",
+  "voice": "<voice alias>",
+  "message": "<msg>"
+}
 ```
